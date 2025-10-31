@@ -1,3 +1,4 @@
+#pragma once
 #include "main.hpp"
 
 // Prints the `text` to stdout, appends '\n' and flushes the stream in a thread-safe manner.
